@@ -1,0 +1,17 @@
+{
+  "name": "ملتقى طلاب الثانوي — ذاكر بذكاء",
+  "short_name": "ملتقى الطلاب",
+  "description": "منصة مذاكرة تفاعلية: كويزات، خرائط ذهنية، بطاقات ذاكرة، تحديات وتتبع مستوى.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A120E",
+  "theme_color": "#0C8F58",
+  "icons": [
+    { "src": "/images/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/images/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
